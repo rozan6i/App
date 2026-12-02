@@ -1,0 +1,6 @@
+{
+  "name": "SecAuditor",
+  "description": "Mobile-first authorized security assessment platform for Web, API, and Android APK testing following OWASP WSTG, ASVS, MASVS, MASTG, and CVSS 4.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
